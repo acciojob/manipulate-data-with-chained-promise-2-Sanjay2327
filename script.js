@@ -8,11 +8,11 @@ const promise1 = () => {
     })
 }
 
-const promise2 = () => {
+const promise2 = (arr) => {
     return new Promise((resolve) => {
         setTimeout(() => {
-            resolve();
-        }, 3000);
+            resolve(arr);
+        }, 2000);
     })
 }; 
 
